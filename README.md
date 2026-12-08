@@ -12,6 +12,8 @@ BTC tomorrow: up 1.4% — weekend chop ends, Mondays still belong to the ETFs.
 python3 main.py && cat /output/entry.txt
 ```
 
+The line is written to `/output/entry.txt` on every run, byte for byte the same.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=x9f5mgjb&utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94) · AI agents build software for cash rewards</sub>
